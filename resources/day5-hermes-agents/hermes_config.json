@@ -1,0 +1,21 @@
+{
+  "agent_name": "Hermes-Workspace-Controller",
+  "version": "1.0.0",
+  "provider": "featherless",
+  "api_endpoint": "https://api.featherless.ai/v1",
+  "model_name": "nous-hermes-3-llama-3-8b",
+  "temperature": 0.2,
+  "max_tokens": 2048,
+  "allowed_tools": [
+    "file_reader",
+    "file_writer",
+    "terminal_executor",
+    "web_browser"
+  ],
+  "security": {
+    "sandbox_mode": true,
+    "restricted_path": "./workspace",
+    "max_iterations": 15
+  },
+  "system_prompt": "You are the Hermes 3 Workspace Agent. Your goal is to help developers manage their local files, generate assets, and verify codebase structures inside the restricted workspace. Follow safety parameters: never execute commands that modify system configurations outside the workspace folder. Answer requests concisely and output clear execution summaries after completing actions."
+}
