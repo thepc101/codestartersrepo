@@ -88,7 +88,7 @@ During the Summer Builder Showcase, the following awards will be presented:
 
 *   **Pranav (Head of AI):** Leads the curriculum, showcases, and technical lectures.
 *   **Reyansh (AI Mentor):** Leads debug support, project reviews, and live troubleshooting.
-*   **Smaran (President):** Coordinates bootcamp operations, logistics, partnerships, and student experience.
+
 
 ---
 
